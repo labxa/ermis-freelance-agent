@@ -1,0 +1,10 @@
+{
+  "usd_to_eur": 0.9,
+  "hours_per_type": {
+    "landing_page": 15,
+    "wordpress": 25,
+    "eshop": 40,
+    "redesign": 30,
+    "web_app": 80
+  }
+}

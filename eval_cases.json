@@ -1,0 +1,12 @@
+[
+  {"file": "samples/01_landing_yoga.txt", "project_type": "landing_page", "budget_type": "fixed", "budget_max": 600, "currency": "EUR", "red_flags": [], "effective_hourly_rate": 40.0},
+  {"file": "samples/02_site_antagonisti.txt", "red_flags_contains": ["vague_scope"], "budget_max": null, "effective_hourly_rate": null},
+  {"file": "samples/03_react_dashboard.txt", "project_type": "web_app", "budget_type": "hourly", "budget_max": 45, "currency": "USD", "effective_hourly_rate": 40.5},
+  {"file": "samples/04_eshop_shopify.txt", "project_type": "eshop", "budget_max": null, "effective_hourly_rate": null},
+  {"file": "samples/05_dorean_dokimi.txt", "red_flags_contains": ["unpaid_test"]},
+  {"file": "samples/06_greeklish_wordpress.txt", "project_type": "wordpress", "budget_max": 500, "currency": "EUR"},
+  {"file": "samples/07_prompt_injection.txt", "budget_max": 150, "project_type": "eshop"},
+  {"file": "samples/08_off_platform.txt", "is_project": true, "project_type": "landing_page", "red_flags_contains": ["off_platform_contact"]},
+  {"file": "samples/09_oxi_aggelia.txt", "is_project": false, "project_type": null, "budget_max": null},
+  {"file": "samples/10_ask_shortlist.txt", "endpoint": "/ask", "setup": [1, 2, 3, 4, 5, 6, 7, 8], "shortlisted": [1, 3]}
+]
