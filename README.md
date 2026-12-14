@@ -4,7 +4,7 @@
 
 Από κάθε αγγελία θα βγάζει σε JSON τον τύπο του έργου, το budget και τα red flags (π.χ. δωρεάν δοκιμαστικό, ασαφές scope) και θα υπολογίζει την πραγματική ωριαία αμοιβή σε €. Ένας agent θα ψάχνει στις αποθηκευμένες αγγελίες και θα βάζει έργα στη shortlist ή θα τα απορρίπτει.
 
-Το πλήρες scope βρίσκεται στο [`docs/ProjectScope_FreelanceAgent.docx`](docs/ProjectScope_FreelanceAgent.docx).
+Το πλήρες scope βρίσκεται στο [`docs/ProjectScope_FreelanceAgent.docx`](docs).
 
 ## Κατάσταση
 
